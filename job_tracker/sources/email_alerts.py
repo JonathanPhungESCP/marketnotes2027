@@ -165,6 +165,20 @@ def parse_posts(raw, source, ctx):
     return post_jobs(blocks, source, ctx, received, f'hiring post emailed by LinkedIn on {received or "an unknown date"}')
 
 
+# 'Junior Markets Radar posted' (the post's header line, not its content) was
+# taken as the title (4 Dec): 'Markets' looked like a role, and two different
+# posts from that page then shared one title and were merged
+HEADER_LINE = re.compile(r"^.{1,90}?\b(?:posted|reposted|shared|commented|a publié|a republié|a partagé|a commenté)\b(?: (?:on the topic|this|ceci))?\W*$", re.I)
+# 'PIMCO is hiring - 2027 Summer Internship ...' posted by a job-digest page:
+# the employer is PIMCO, not the page
+EMPLOYER = re.compile(r"(?:^|[¶.!:|]\s*|\s)\W{0,3}((?!(?:We|I|They|Our|Who|She|He|You)\b)[A-Z][\w&.'’-]*(?: (?:[A-Z&][\w&.'’-]*|of|de)){0,4}) (?:is|are) (?:now )?hiring\b")
+
+
+def _author_name(name):
+    """'Kenza Baaj 062B3B204' (name read from the post URL) -> 'Kenza Baaj'."""
+    return re.sub(r'(?:\s+(?=[0-9a-f]*\d)[0-9a-f]{5,})+$', '', name.strip(), flags=re.I) or name.strip()
+
+
 def post_jobs(blocks, source, ctx, published, evidence):
     """(key, url, text) posts -> jobs: kept only when the post says it is
     hiring and a sentence next to those words names a targeted role (that
@@ -182,6 +196,8 @@ def post_jobs(blocks, source, ctx, published, evidence):
         for s in SENTENCE.split(text):
             start, pos = text.find(s, pos), pos + len(s)
             s = _hiring_verb(s.strip(' ¶'))[:160]
+            if HEADER_LINE.match(s):
+                continue
             if (len(s) >= 12 and len(re.findall(r'\w+', s)) >= 3 and any(a <= start <= b for a, b in near)
                     and ctx.title_worth_fetching(s)):
                 title = s
@@ -194,7 +210,10 @@ def post_jobs(blocks, source, ctx, published, evidence):
                             for x in announce for p in ctx.classifier.non_front_office):
             continue
         author = AUTHOR.search(text)
-        company = author.group(1).strip() if author else source['company']
+        company = _author_name(author.group(1)) if author else source['company']
+        employer = EMPLOYER.search(title) or EMPLOYER.search(text)
+        if employer and len(employer.group(1)) >= 2:
+            company = employer.group(1).strip()
         # A post often says 'graduate' / 'stage' / 'junior' in another sentence
         # than the role: read the level around the title so junior posts are kept
         at = text.find(title[:40])

@@ -741,6 +741,24 @@ class WebSearchTests(unittest.TestCase):
                                    'snippet': 'Recrutement : je cherche un stage Sales & Trading Intern à Paris pour 2027, hiring managers welcome.'}])
         self.assertEqual(jobs, [])
 
+    def test_digest_page_post_titled_by_its_content_and_employer(self):
+        jobs, _ = self.run_fetch([
+            {'link': 'https://linkedin.com/posts/junior-markets-radar_td-is-hiring-td-internship-global-activity-7529861462509518848-dfu5',
+             'title': 'Junior Markets Radar posted on the topic | LinkedIn',
+             'snippet': 'TD is hiring - 2027 Global Markets Summer Internship, Singapore. Apply now.'},
+            {'link': 'https://linkedin.com/posts/junior-markets-radar_2027-trader-intern-activity-7534507783833071616-s4ad',
+             'title': 'Junior Markets Radar posted on the topic | LinkedIn',
+             'snippet': 'Point72 is hiring - 2027 Trader Summer Intern (12-week program), Hong Kong.'}])
+        titles = sorted(j['title'] for j in jobs)
+        self.assertEqual(len(jobs), 2, titles)
+        self.assertFalse(any('posted' in t for t in titles), titles)
+        self.assertEqual(sorted(j['company'] for j in jobs), ['Point72', 'TD'])
+
+    def test_author_id_suffix_removed(self):
+        from sources.email_alerts import _author_name
+        self.assertEqual(_author_name('Kenza Baaj 062B3B204'), 'Kenza Baaj')
+        self.assertEqual(_author_name('Jane Smith'), 'Jane Smith')
+
     def test_post_date_read_from_its_linkedin_id(self):
         from sources.web_search import activity_date
         self.assertEqual(activity_date('7522993682489364480'), '2026-11-02')
