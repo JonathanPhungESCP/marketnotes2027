@@ -2,58 +2,6 @@
   "about": "Offers found once a day by the scheduled Claude web search session. Only what web search results show is recorded. Read by the tracker (source 'Web search (daily Claude session)'); the usual filters apply.",
   "leads": [
     {
-      "title": "2027 Credit & Insurance Summer Analyst - Singapore",
-      "company": "Blackstone",
-      "location": "Singapore",
-      "url": "https://growthequityinterviewguide.com/job/summer-analyst-credit-insurance-blackstone-sg",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "The 2027 Blackstone Credit & Insurance Summer Analyst position in Singapore offers a fantastic opportunity for students to dive into the world of credit investing.",
-      "site": "growthequityinterviewguide.com",
-      "found": "2026-11-08",
-      "query": "credit trading summer analyst 2027 Hong Kong Singapore"
-    },
-    {
-      "title": "Stage Investment Analyst - Janvier 2027",
-      "company": "Rothschild & Co Asset Management",
-      "location": "Paris",
-      "url": "https://www.rothschildandco.com/de-de/careers/experienced-professionals/stellenangebote-suchen/stage-investment-analyst---janvier-2027/",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "6-month internship from January 2027 supporting the fund investment team in Paris: portfolio monitoring, new investment ideas, meetings with company executives and sell-side analysts, quantitative monitoring tools. Bac+4/5, Bloomberg/FactSet.",
-      "site": "www.rothschildandco.com",
-      "found": "2026-11-08",
-      "query": "stage analyste marchés financiers 2027 Paris asset management gestion de portefeuille"
-    },
-    {
-      "title": "2027 | EMEA | London | FICC & Equities (Sales & Trading) | Seasonal/OffCycle",
-      "company": "Goldman Sachs",
-      "location": "London",
-      "url": "https://targetjobs.co.uk/jobs/2027-emea-london-ficc-equities-sales-trading-seasonaloffcycle-243095",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "Goldman Sachs 2027 EMEA London FICC & Equities (Sales & Trading) seasonal / off-cycle internship.",
-      "site": "targetjobs.co.uk",
-      "found": "2026-11-08",
-      "query": "London markets spring 2027 off-cycle sales trading intern deadline January 2027"
-    },
-    {
-      "title": "Trading Intern (Summer 2027) - DV Commodities",
-      "company": "DV Trading",
-      "location": "London",
-      "url": "https://www.tradermath.org/firms/dv-trading/jobs/trading-intern-summer-2027-dv-commodities-in-london-a23076",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "DV Commodities Summer 2027 trading internship in London for students graduating in 2027 or 2028 with a quantitative or related degree; over 35 desks across London, New York, Chicago, Houston and Dubai.",
-      "site": "www.tradermath.org",
-      "found": "2026-11-08",
-      "query": "graduate trader Dubai 2027 commodity trading house"
-    },
-    {
       "title": "Sales, Trading and Structuring Graduate Programme 2027 Singapore",
       "company": "Barclays",
       "location": "Singapore",
@@ -1859,6 +1807,58 @@
       "site": "group.bnpparibas",
       "found": "2026-12-08",
       "query": "stage recherche actions OR stratégie marchés Paris juillet 2027"
+    },
+    {
+      "title": "V.I.E. - 12 months - Structure Equity Derivatives Trading F/M",
+      "company": "Natixis CIB",
+      "location": "Hong Kong",
+      "url": "https://www.welcometothejungle.com/en/companies/natixis/jobs/v-i-e-12-months-structure-equity-derivatives-trading-f-m_hong-kong",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "VIE 12 mois, trading dérivés actions structurés, Natixis Hong Kong. Date de publication et de début non visibles (lien WTTJ dans une version d'une autre langue à l'origine).",
+      "site": "www.welcometothejungle.com",
+      "found": "2026-12-09",
+      "query": "Natixis \"trainee\" OR \"stagiaire\" Hong Kong derivatives desk 2027"
+    },
+    {
+      "title": "Stage 6 mois - Assistant Gérant Conseil (F/H)",
+      "company": "Natixis Wealth Management",
+      "location": "Paris",
+      "url": "https://www.welcometothejungle.com/en/companies/natixis/jobs/stage-6-mois-assistant-gerant-conseil-f-h_paris_NATIX_NXpGxLl",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "Stage 6 mois dès janvier 2027, équipe Investissements & Solutions Marché (NWM), Paris. Date de publication non visible.",
+      "site": "www.welcometothejungle.com",
+      "found": "2026-12-09",
+      "query": "stage gestion d'actifs Paris 2027 gérant assistant fonds offre décembre"
+    },
+    {
+      "title": "Stage Investment Specialist (F/H) - Janvier 2027",
+      "company": "BNP Paribas Asset Management",
+      "location": "Paris (La Défense)",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-investment-specialist-f-h-janvier-2027",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "Stage début janvier 2027, assistant des Investment Specialists sur l'expertise multi-asset, Puteaux/La Défense. Date de publication non visible.",
+      "site": "group.bnpparibas",
+      "found": "2026-12-09",
+      "query": "stage gestion d'actifs Paris 2027 gérant assistant fonds offre décembre"
+    },
+    {
+      "title": "Intern - Equities, Securities Trading (Spring 2027, Jan to Jun)",
+      "company": "SGX Group",
+      "location": "Singapore",
+      "url": "https://careers.sgx.com/job/Singapore-Intern-Equities%2C-Securities-Trading-%28Spring-2027%2C-Jan-to-Jun%29/1358926066/",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "Stage off-cycle janvier-juin 2027, équipe Equities Securities Trading chez SGX (bourse, pas desk bancaire). Date de publication non visible.",
+      "site": "careers.sgx.com",
+      "found": "2026-12-09",
+      "query": "Singapore investment research analyst intern 2027 equity research off-cycle"
     }
   ]
 }
