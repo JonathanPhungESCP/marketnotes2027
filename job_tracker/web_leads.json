@@ -2,58 +2,6 @@
   "about": "Offers found once a day by the scheduled Claude web search session. Only what web search results show is recorded. Read by the tracker (source 'Web search (daily Claude session)'); the usual filters apply.",
   "leads": [
     {
-      "title": "Markets – Sales and Trading, Full Time Analyst, London, United Kingdom – 2027",
-      "company": "Citi",
-      "location": "London",
-      "url": "https://jobs.citi.com/job/london/markets-sales-and-trading-full-time-analyst-london-united-kingdom-2027/287/100186099392",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "Citi Markets Sales and Trading full-time analyst, London, 2027 graduate intake.",
-      "site": "jobs.citi.com",
-      "found": "2026-11-12",
-      "query": "London summer analyst 2027 trading application deadline December 2026"
-    },
-    {
-      "title": "2027 Summer Internship Program - Trading (London)",
-      "company": "Brevan Howard",
-      "location": "London",
-      "url": "https://www.kadoa.com/quant/job/brevan-howard-2027-summer-internship-program-trading-london-c81a07c1",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "Brevan Howard 2027 summer internship program, trading, London; only one application to the Summer Internship Program globally.",
-      "site": "www.kadoa.com",
-      "found": "2026-11-12",
-      "query": "London summer analyst 2027 trading application deadline December 2026"
-    },
-    {
-      "title": "V.I.E. Trading Assistant - EMM (Equity Derivatives) - Hong Kong",
-      "company": "Societe Generale",
-      "location": "Hong Kong",
-      "url": "https://careers.societegenerale.com/en/sg_careers_offers_entity/96720",
-      "published": "2026-08-25",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "VIE Trading Assistant on the EMM desk (equity derivatives), Hong Kong, 12 months; start date 1 January 2027, published 25 August 2026; M2 degree required before start.",
-      "site": "careers.societegenerale.com",
-      "found": "2026-11-12",
-      "query": "offre VIE 2027 banque de marché Société Générale Natixis BNP trading Asie"
-    },
-    {
-      "title": "Off-Cycle Intern, Investment Group / Portfolio Development (Singapore, Jan - Jun 2027)",
-      "company": "Temasek",
-      "location": "Singapore",
-      "url": "https://jobs.haceonline.org/job/off-cycle-intern-investment-groupportfolio-development-singapore-jan-jun-2027-1368311957a0/85396629/",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "Temasek off-cycle internship, Investment Group / Portfolio Development, Singapore, January to June 2027.",
-      "site": "jobs.haceonline.org",
-      "found": "2026-11-12",
-      "query": "Singapore portfolio analyst graduate 2027 fund management GIC Temasek graduate programme"
-    },
-    {
       "title": "Stage - Assistant Sales Derivatives Execution and Clearing (H/F)",
       "company": "BNP Paribas",
       "location": "Paris",
@@ -1820,6 +1768,32 @@
       "site": "group.bnpparibas",
       "found": "2026-12-12",
       "query": "Hong Kong management trainee 2027 asset management OR insurance investment markets apply"
+    },
+    {
+      "title": "2027 Quantitative Researcher (Graduate) - DV QES",
+      "company": "DV Trading",
+      "location": "Hong Kong",
+      "url": "https://job-boards.greenhouse.io/dvtrading/jobs/4691298005",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "Poste graduate 2027 de quant researcher (DV QES), Hong Kong, firme de trading propriétaire. Date de publication et deadline non visibles.",
+      "site": "job-boards.greenhouse.io",
+      "found": "2026-12-13",
+      "query": "Hong Kong graduate analyst 2027 trading firm OR market maker apply now"
+    },
+    {
+      "title": "2027 Analytics Graduate Programme",
+      "company": "Glencore",
+      "location": "London",
+      "url": "https://mining.com/jobs/535612787/apply",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "Programme graduate 2027 : analystes qui appuient les traders énergie avec des analyses de données ; 2.1 en matière quantitative, diplômés 2027 acceptés. Via mining.com (agrégateur), deadline non visible.",
+      "site": "mining.com",
+      "found": "2026-12-13",
+      "query": "London 2027 graduate trading analyst energy OR power closing January 2027 apply"
     }
   ]
 }
