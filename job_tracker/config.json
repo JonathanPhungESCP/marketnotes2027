@@ -264,7 +264,12 @@
       "\\bproduction\\b",
       "\\bia agentique\\b",
       "\\bautomatisation\\b",
-      "\\bclient relationship management\\b"
+      "\\bclient relationship management\\b",
+      "\\bcollateral\\b(?!.{0,40}\\btrad)",
+      "\\bvalorisation\\b",
+      "\\bvaluation control\\b",
+      "\\bproduct control\\b",
+      "\\bam[ée]lioration des contr[ôo]les\\b"
     ],
     "entry_types": {
       "vie": [

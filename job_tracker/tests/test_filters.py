@@ -440,3 +440,15 @@ class WorkdayRateLimitTests(unittest.TestCase):
         due = [sum(_due({'company': 'Citi'}, SimpleNamespace(now=datetime(2026, 11, 20, h, tzinfo=timezone.utc)))
                    for h in range(24))]
         self.assertEqual(due, [8])
+
+
+class MiddleOfficeTitlesTests(unittest.TestCase):
+    """Collateral / valuation-control titles alerted 8 and 14 Dec."""
+
+    def test_collateral_and_valuation_control_rejected(self):
+        for title in ('Derivatives Collateral & Securities - Analyst',
+                      'Stage - Suivi de valorisation des dérivés OTC et amélioration des contrôles'):
+            self.assertEqual(classify(title).reject_reason, 'non front-office title', title)
+
+    def test_collateral_trading_desk_not_rejected_as_middle_office(self):
+        self.assertNotEqual(classify('XVA & Collateral Trader').reject_reason, 'non front-office title')
