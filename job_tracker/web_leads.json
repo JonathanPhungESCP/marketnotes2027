@@ -2,32 +2,6 @@
   "about": "Offers found once a day by the scheduled Claude web search session. Only what web search results show is recorded. Read by the tracker (source 'Web search (daily Claude session)'); the usual filters apply.",
   "leads": [
     {
-      "title": "Quantitative Research Intern 2027",
-      "company": "IMC Trading",
-      "location": "Hong Kong",
-      "url": "https://www.imc.com/hk/careers/jobs/4941208101",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "IMC Quantitative Research Intern 2027, Hong Kong; start in May or June 2027 required.",
-      "site": "www.imc.com",
-      "found": "2026-11-16",
-      "query": "Hong Kong quantitative research markets intern 2027 bank strats summer"
-    },
-    {
-      "title": "Alternance 1 an - Assistant Equity Linked (F/H)",
-      "company": "Natixis CIB (Groupe BPCE)",
-      "location": "Paris",
-      "url": "https://www.wizbii.com/company/groupe-bpce/job/emploi-alternance-1-an-assistant-equity-linked-f-h-bpce-recrutement",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "Alternance d'un an, assistant Equity Linked, Natixis CIB (Groupe BPCE), Paris. Date de début non précisée dans les résultats.",
-      "site": "www.wizbii.com",
-      "found": "2026-11-16",
-      "query": "alternance 2027 marchés financiers Paris banque front office rentrée septembre 2027"
-    },
-    {
       "title": "Quant Trader Internship 2027 (London)",
       "company": "Maven Securities",
       "location": "London",
@@ -1625,6 +1599,58 @@
       "site": "targetjobs.co.uk",
       "found": "2026-12-16",
       "query": "London 2027 off-cycle internship commodities OR energy trading January start"
+    },
+    {
+      "title": "VIE Sales Assistant - FI Solutions & Financing Sales",
+      "company": "Crédit Agricole CIB",
+      "location": "Singapore",
+      "url": "https://www.iagora.com/work/fr/offre/VIE-singapour-ventes/6622480",
+      "published": "2026-11-25",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "VIE 12 mois, équipe FI Solutions & Financing Sales, Singapour ; prise de fonction 01/01/2027, offre publiée le 25/11/2026 (selon l'extrait iAgora, agrégateur).",
+      "site": "www.iagora.com",
+      "found": "2026-12-17",
+      "query": "VIE Hong Kong OR Singapour 2027 salle des marchés trading assistant offre publiée"
+    },
+    {
+      "title": "V.I.E. Trader Assistant - Synthetic Trading desk",
+      "company": "Société Générale",
+      "location": "Hong Kong",
+      "url": "https://www.welcometothejungle.com/en/companies/societe-generale/jobs/v-i-e-trader-assistant-synthetic-trading-desk_hong-kong",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "VIE trader assistant sur le desk Synthetic Trading (dérivés actions), Hong Kong, réf. 260006F3. Date de début et de publication non visibles.",
+      "site": "www.welcometothejungle.com",
+      "found": "2026-12-17",
+      "query": "VIE Hong Kong OR Singapour 2027 salle des marchés trading assistant offre publiée"
+    },
+    {
+      "title": "Trader Assistant - Fixed Income Exotic Derivatives (VIE)",
+      "company": "Société Générale",
+      "location": "Hong Kong",
+      "url": "https://en.wizbii.com/company/socit-gnrale/job/trader-assistant-fixed-income-exotic-derivatives-vie-hong-kong",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "VIE trader assistant, trading de dérivés exotiques de taux (MARK), Hong Kong. La page indique que l'offre expire bientôt ; dates non visibles.",
+      "site": "en.wizbii.com",
+      "found": "2026-12-17",
+      "query": "VIE Hong Kong OR Singapour 2027 salle des marchés trading assistant offre publiée"
+    },
+    {
+      "title": "Stage - Produits Structurés - Sales & Marketing - Paris/Nyon",
+      "company": "Kepler Cheuvreux",
+      "location": "Paris",
+      "url": "https://keplercheuvreux.teamtailor.com/jobs/5702857-stage-produits-structures-sales-marketing-paris-nyon",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "Stage produits structurés (sales & marketing), Paris ou Nyon. Date de début et de publication non visibles : à vérifier.",
+      "site": "keplercheuvreux.teamtailor.com",
+      "found": "2026-12-17",
+      "query": "stage structureur OR ingénieur produits structurés Paris janvier 2027"
     }
   ]
 }
