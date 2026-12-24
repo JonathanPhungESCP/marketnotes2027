@@ -2,19 +2,6 @@
   "about": "Offers found once a day by the scheduled Claude web search session. Only what web search results show is recorded. Read by the tracker (source 'Web search (daily Claude session)'); the usual filters apply.",
   "leads": [
     {
-      "title": "Stage - Assistant Sales Exchange Traded Solutions (ETS) France (H/F)",
-      "company": "BNP Paribas",
-      "location": "Paris",
-      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-assistant-sales-exchange-traded-solutions-ets-france-h-f",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "BNP Paribas Global Markets stage Assistant Sales Exchange Traded Solutions (ETS) France, Paris. Date de début non précisée dans les résultats.",
-      "site": "group.bnpparibas",
-      "found": "2026-11-23",
-      "query": "stage 2027 Paris trading structuration offre publiée novembre 2026 BNP Paribas Natixis Société Générale"
-    },
-    {
       "title": "Graduate Trader (Hong Kong)",
       "company": "Flow Traders",
       "location": "Hong Kong",
@@ -1326,6 +1313,19 @@
       "site": "group.bnpparibas",
       "found": "2026-12-23",
       "query": "stage gestion actions OR obligataire Paris mars 2027 OR avril 2027 asset management"
+    },
+    {
+      "title": "Summer Internship 2027 - Investment Management",
+      "company": "Employeur non identifié (via JobStreet)",
+      "location": "Singapore",
+      "url": "https://sg.jobstreet.com/job/96139758",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "Stage d'été 2027 en investment management (due diligence de fonds, recherche de marché), Singapour, pour étudiants en finance/économie. Employeur et date de publication non visibles : à vérifier.",
+      "site": "sg.jobstreet.com",
+      "found": "2026-12-24",
+      "query": "Singapore 2027 graduate investment research OR strategy analyst asset manager apply"
     }
   ]
 }
