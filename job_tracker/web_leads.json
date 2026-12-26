@@ -2,19 +2,6 @@
   "about": "Offers found once a day by the scheduled Claude web search session. Only what web search results show is recorded. Read by the tracker (source 'Web search (daily Claude session)'); the usual filters apply.",
   "leads": [
     {
-      "title": "V.I.E. Research Analyst - Global Banking & Investor Solutions - Hong Kong",
-      "company": "Societe Generale",
-      "location": "Hong Kong",
-      "url": "https://careers.societegenerale.com/en/sg_careers_offers_entity/96833",
-      "published": "2026-09-01",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "Societe Generale VIE Research Analyst, Hong Kong, 12 months, covering Asia's economies and financial markets; start date 2027/01/01, publication date 2026/09/01. (Link inferred from search results, to verify.)",
-      "site": "careers.societegenerale.com",
-      "found": "2026-11-25",
-      "query": "Hong Kong 2027 internship sales trading Société Générale Hong Kong intern 2027 global markets"
-    },
-    {
       "title": "Intern - FX & Digital Assets Derivatives (Spring 2027, Jan to Jun)",
       "company": "SGX Group",
       "location": "Singapore",
@@ -1261,6 +1248,19 @@
       "site": "builtinsingapore.com",
       "found": "2026-12-25",
       "query": "Singapore Hong Kong graduate trainee commodity trading 2027 deadline January"
+    },
+    {
+      "title": "2027 Summer Internship Program - Systematic Trading",
+      "company": "Brevan Howard",
+      "location": "London",
+      "url": "https://targetjobs.co.uk/jobs/2027-summer-internship-program-systematic-trading-247113",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "Stage d'été 2027 en trading systématique chez Brevan Howard (hedge fund macro), Londres ; une seule candidature au programme global. Deadline non visible.",
+      "site": "targetjobs.co.uk",
+      "found": "2026-12-26",
+      "query": "London 2027 internship commodities OR macro hedge fund closing date January 2027"
     }
   ]
 }
