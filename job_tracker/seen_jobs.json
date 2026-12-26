@@ -8011,7 +8011,7 @@
    "url": "https://cicc.zhiye.com/zpdetail/151280157"
   }
  },
- "last_send_slot": "2026-12-26T08:08:49.119048+00:00",
+ "last_send_slot": "2026-12-26T09:15:53.458392+00:00",
  "last_status_date": "2026-12-25",
  "page_watches": {
   "Sucden": "fcc1af1377252db3"
@@ -8053,8 +8053,7 @@
    "last_ok": "2026-12-26"
   },
   "BBVA": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bbva.wd3.myworkdayjobs.com/wday/cxs/bbva/BBVA/jobs",
+   "consecutive_failures": 0,
    "last_listed": 19,
    "last_ok": "2026-12-26"
   },
@@ -8079,8 +8078,7 @@
    "last_ok": "2026-12-26"
   },
   "BP (early careers)": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bpinternational.wd3.myworkdayjobs.com/wday/cxs/bpinternational/bpEarlyCareers/jobs",
+   "consecutive_failures": 0,
    "last_listed": 7,
    "last_ok": "2026-12-26"
   },
@@ -8105,8 +8103,7 @@
    "last_ok": "2026-12-26"
   },
   "Barclays": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs",
+   "consecutive_failures": 0,
    "last_listed": 92,
    "last_ok": "2026-12-26"
   },
@@ -8116,7 +8113,8 @@
    "last_ok": "2026-12-26"
   },
   "BlackRock": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professional/jobs",
    "last_listed": 33,
    "last_ok": "2026-12-26"
   },
@@ -8131,13 +8129,14 @@
    "last_ok": "2026-12-26"
   },
   "Business France (VIE)": {
-   "consecutive_failures": 290,
+   "consecutive_failures": 291,
    "last_error": "403 access denied for https://civiweb-api-prd.azurewebsites.net/api/Offers/search",
    "last_listed": 805,
    "last_ok": "2026-11-30"
   },
   "CIBC": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/search/jobs",
    "last_listed": 6,
    "last_ok": "2026-12-26"
   },
@@ -8167,8 +8166,7 @@
    "last_ok": "2026-12-26"
   },
   "Castleton Commodities": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://osv-cci.wd1.myworkdayjobs.com/wday/cxs/osv_cci/CCICareers/jobs",
+   "consecutive_failures": 0,
    "last_listed": 7,
    "last_ok": "2026-12-26"
   },
@@ -8188,7 +8186,8 @@
    "last_ok": "2026-12-26"
   },
   "Citi": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs",
    "last_listed": 600,
    "last_ok": "2026-12-26"
   },
@@ -8203,7 +8202,8 @@
    "last_ok": "2026-12-26"
   },
   "ConocoPhillips": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs",
    "last_listed": 2,
    "last_ok": "2026-12-26"
   },
@@ -8237,7 +8237,8 @@
    "last_ok": "2026-12-26"
   },
   "Deutsche Bank": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs",
    "last_listed": 80,
    "last_ok": "2026-12-26"
   },
@@ -8247,14 +8248,12 @@
    "last_ok": "2026-12-26"
   },
   "EDF Trading": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://edftrading.wd1.myworkdayjobs.com/wday/cxs/edftrading/EDFTrading/jobs",
+   "consecutive_failures": 0,
    "last_listed": 26,
    "last_ok": "2026-12-26"
   },
   "Eastspring Investments": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://prudential.wd3.myworkdayjobs.com/wday/cxs/prudential/prudential_eastspring/jobs",
+   "consecutive_failures": 0,
    "last_listed": 21,
    "last_ok": "2026-12-26"
   },
@@ -8273,8 +8272,7 @@
    "last_ok": "2026-12-26"
   },
   "Equinor": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://equinor.wd3.myworkdayjobs.com/wday/cxs/equinor/EQNR/jobs",
+   "consecutive_failures": 0,
    "last_listed": 5,
    "last_ok": "2026-12-26"
   },
@@ -8289,7 +8287,8 @@
    "last_ok": "2026-12-26"
   },
   "Fidelity International": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/001/jobs",
    "last_listed": 18,
    "last_ok": "2026-12-26"
   },
@@ -8383,13 +8382,13 @@
    "last_ok": "2026-12-26"
   },
   "ING": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ing.wd3.myworkdayjobs.com/wday/cxs/ing/ICSGBLCOR/jobs",
    "last_listed": 20,
    "last_ok": "2026-12-26"
   },
   "Invesco": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZ/jobs",
+   "consecutive_failures": 0,
    "last_listed": 12,
    "last_ok": "2026-12-26"
   },
@@ -8399,7 +8398,7 @@
    "last_ok": "2026-12-26"
   },
   "JPMorgan": {
-   "consecutive_failures": 29,
+   "consecutive_failures": 30,
    "last_error": "SiteUnavailable: jpmc.fa.oraclecloud.com is down for maintenance (its \"currently unavailable\" page was served); later runs retry",
    "last_listed": 575,
    "last_ok": "2026-12-23"
@@ -8435,12 +8434,14 @@
    "last_ok": "2026-12-26"
   },
   "Lazard": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://icbpjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs;siteNu",
    "last_listed": 16,
    "last_ok": "2026-12-26"
   },
   "Lazard (students)": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://icbpjb.fa.ocs.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs;siteNu",
    "last_listed": 9,
    "last_ok": "2026-12-26"
   },
@@ -8460,8 +8461,7 @@
    "last_ok": "2026-12-26"
   },
   "Lloyds Banking Group": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/lbg_Careers/jobs",
+   "consecutive_failures": 0,
    "last_listed": 35,
    "last_ok": "2026-12-26"
   },
@@ -8471,7 +8471,8 @@
    "last_ok": "2026-12-26"
   },
   "MUFG": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mufgub.wd3.myworkdayjobs.com/wday/cxs/mufgub/MUFG-Careers/jobs",
    "last_listed": 144,
    "last_ok": "2026-12-26"
   },
@@ -8507,7 +8508,7 @@
   },
   "Millennium": {
    "consecutive_failures": 0,
-   "last_listed": 115,
+   "last_listed": 106,
    "last_ok": "2026-12-26"
   },
   "Mizuho (EMEA)": {
@@ -8516,13 +8517,13 @@
    "last_ok": "2026-12-26"
   },
   "Morgan Stanley": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs",
    "last_listed": 92,
    "last_ok": "2026-12-26"
   },
   "NatWest Group": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rbs.wd3.myworkdayjobs.com/wday/cxs/rbs/RBS/jobs",
+   "consecutive_failures": 0,
    "last_listed": 55,
    "last_ok": "2026-12-26"
   },
@@ -8602,7 +8603,8 @@
    "last_ok": "2026-12-26"
   },
   "Repsol (incl. Repsol Trading)": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://repsol.wd3.myworkdayjobs.com/wday/cxs/repsol/Repsol/jobs",
    "last_listed": 56,
    "last_ok": "2026-12-26"
   },
@@ -8637,7 +8639,8 @@
    "last_ok": "2026-12-26"
   },
   "Shell": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs",
    "last_listed": 15,
    "last_ok": "2026-12-26"
   },
@@ -8657,7 +8660,8 @@
    "last_ok": "2026-12-26"
   },
   "State Street": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs",
    "last_listed": 90,
    "last_ok": "2026-12-26"
   },
@@ -8667,8 +8671,7 @@
    "last_ok": "2026-12-26"
   },
   "TD Securities": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/jobs",
+   "consecutive_failures": 0,
    "last_listed": 41,
    "last_ok": "2026-12-26"
   },
@@ -8697,7 +8700,8 @@
    "last_ok": "2026-12-26"
   },
   "Trafigura": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://trafigura.wd3.myworkdayjobs.com/wday/cxs/trafigura/TrafiguraCareerSite/jobs",
    "last_listed": 19,
    "last_ok": "2026-12-26"
   },
@@ -8737,7 +8741,8 @@
    "last_ok": "2026-12-26"
   },
   "Wellington Management": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wellington.wd5.myworkdayjobs.com/wday/cxs/wellington/External/jobs",
    "last_listed": 33,
    "last_ok": "2026-12-26"
   },
