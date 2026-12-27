@@ -6512,7 +6512,7 @@
     "title:brevan howard:2027 summer internship program trading singapore:singapore"
    ],
    "first_seen": "2026-10-21T04:17:10+00:00",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "location": "Singapore",
    "notified_at": "2026-10-21T04:17:10+00:00",
    "status": "open",
@@ -7332,7 +7332,7 @@
     "title:ocbc bank of singapore:internship global markets asset liability management central liability unit jul to dec 2026:singapore"
    ],
    "first_seen": "2026-11-03T07:11:58+00:00",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "location": "OCBC Singapore",
    "notified_at": "2026-11-03T07:11:58+00:00",
    "status": "open",
@@ -7556,7 +7556,7 @@
     "title:ocbc bank of singapore:internship global markets equities derivatives jan jun 2027:singapore"
    ],
    "first_seen": "2026-11-03T06:12:14+00:00",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "location": "OCBC Singapore",
    "notified_at": "2026-11-03T06:12:14+00:00",
    "status": "open",
@@ -7588,7 +7588,7 @@
     "title:ocbc bank of singapore:internship global markets emerging markets rates ndf global mkts sgd rates jan jun 2027:singapore"
    ],
    "first_seen": "2026-11-03T06:12:12+00:00",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "location": "OCBC Singapore",
    "notified_at": "2026-11-03T06:12:12+00:00",
    "status": "open",
@@ -7604,7 +7604,7 @@
     "title:ocbc bank of singapore:internship global markets asset liability management portfolio intelligence unit jan jun 2027:singapore"
    ],
    "first_seen": "2026-11-03T06:12:10+00:00",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "location": "OCBC Singapore",
    "notified_at": "2026-11-03T06:12:10+00:00",
    "status": "open",
@@ -7620,7 +7620,7 @@
     "title:ocbc bank of singapore:internship global markets equities digital platforms jan 2027 to jun 2027:singapore"
    ],
    "first_seen": "2026-11-03T06:12:09+00:00",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "location": "OCBC Singapore",
    "notified_at": "2026-11-03T06:12:09+00:00",
    "status": "open",
@@ -7636,7 +7636,7 @@
     "title:ocbc bank of singapore:internship global markets market connectivity global markets equities jan 2027 to jun 2027:singapore"
    ],
    "first_seen": "2026-11-03T06:12:08+00:00",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "location": "OCBC Singapore",
    "notified_at": "2026-11-03T06:12:08+00:00",
    "status": "open",
@@ -7652,7 +7652,7 @@
     "title:ocbc bank of singapore:internship global markets equities institutional dealing jan 2027 to jun 2027:singapore"
    ],
    "first_seen": "2026-11-11T08:12:29+00:00",
-   "last_seen": "2026-12-26",
+   "last_seen": "2026-12-27",
    "location": "OCBC Singapore",
    "notified_at": "2026-11-11T08:12:29+00:00",
    "status": "open",
@@ -8012,7 +8012,7 @@
    "url": "https://cicc.zhiye.com/zpdetail/151280157"
   }
  },
- "last_send_slot": "2026-12-27T05:09:11.852332+00:00",
+ "last_send_slot": "2026-12-27T06:10:59.930874+00:00",
  "last_status_date": "2026-12-26",
  "page_watches": {
   "Sucden": "fcc1af1377252db3"
@@ -8079,8 +8079,7 @@
    "last_ok": "2026-12-27"
   },
   "BP (early careers)": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://bpinternational.wd3.myworkdayjobs.com/wday/cxs/bpinternational/bpEarlyCareers/jobs",
+   "consecutive_failures": 0,
    "last_listed": 7,
    "last_ok": "2026-12-27"
   },
@@ -8105,8 +8104,7 @@
    "last_ok": "2026-12-27"
   },
   "Barclays": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Barclays/jobs",
+   "consecutive_failures": 0,
    "last_listed": 92,
    "last_ok": "2026-12-27"
   },
@@ -8116,7 +8114,8 @@
    "last_ok": "2026-12-27"
   },
   "BlackRock": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professional/jobs",
    "last_listed": 33,
    "last_ok": "2026-12-27"
   },
@@ -8131,13 +8130,14 @@
    "last_ok": "2026-12-27"
   },
   "Business France (VIE)": {
-   "consecutive_failures": 299,
+   "consecutive_failures": 300,
    "last_error": "403 access denied for https://civiweb-api-prd.azurewebsites.net/api/Offers/search",
    "last_listed": 805,
    "last_ok": "2026-11-30"
   },
   "CIBC": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/search/jobs",
    "last_listed": 6,
    "last_ok": "2026-12-27"
   },
@@ -8187,7 +8187,8 @@
    "last_ok": "2026-12-27"
   },
   "Citi": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs",
    "last_listed": 600,
    "last_ok": "2026-12-27"
   },
@@ -8202,7 +8203,8 @@
    "last_ok": "2026-12-27"
   },
   "ConocoPhillips": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://conocophillips.wd1.myworkdayjobs.com/wday/cxs/conocophillips/External/jobs",
    "last_listed": 2,
    "last_ok": "2026-12-27"
   },
@@ -8236,7 +8238,8 @@
    "last_ok": "2026-12-27"
   },
   "Deutsche Bank": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs",
    "last_listed": 80,
    "last_ok": "2026-12-27"
   },
@@ -8246,14 +8249,12 @@
    "last_ok": "2026-12-27"
   },
   "EDF Trading": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://edftrading.wd1.myworkdayjobs.com/wday/cxs/edftrading/EDFTrading/jobs",
+   "consecutive_failures": 0,
    "last_listed": 26,
    "last_ok": "2026-12-27"
   },
   "Eastspring Investments": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://prudential.wd3.myworkdayjobs.com/wday/cxs/prudential/prudential_eastspring/jobs",
+   "consecutive_failures": 0,
    "last_listed": 21,
    "last_ok": "2026-12-27"
   },
@@ -8272,8 +8273,7 @@
    "last_ok": "2026-12-27"
   },
   "Equinor": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://equinor.wd3.myworkdayjobs.com/wday/cxs/equinor/EQNR/jobs",
+   "consecutive_failures": 0,
    "last_listed": 6,
    "last_ok": "2026-12-27"
   },
@@ -8288,7 +8288,8 @@
    "last_ok": "2026-12-27"
   },
   "Fidelity International": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fil.wd3.myworkdayjobs.com/wday/cxs/fil/001/jobs",
    "last_listed": 18,
    "last_ok": "2026-12-27"
   },
@@ -8382,7 +8383,8 @@
    "last_ok": "2026-12-27"
   },
   "ING": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ing.wd3.myworkdayjobs.com/wday/cxs/ing/ICSGBLCOR/jobs",
    "last_listed": 20,
    "last_ok": "2026-12-27"
   },
@@ -8457,8 +8459,7 @@
    "last_ok": "2026-12-27"
   },
   "Lloyds Banking Group": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lbg.wd3.myworkdayjobs.com/wday/cxs/lbg/lbg_Careers/jobs",
+   "consecutive_failures": 0,
    "last_listed": 35,
    "last_ok": "2026-12-27"
   },
@@ -8468,7 +8469,8 @@
    "last_ok": "2026-12-27"
   },
   "MUFG": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mufgub.wd3.myworkdayjobs.com/wday/cxs/mufgub/MUFG-Careers/jobs",
    "last_listed": 144,
    "last_ok": "2026-12-27"
   },
@@ -8513,13 +8515,13 @@
    "last_ok": "2026-12-27"
   },
   "Morgan Stanley": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs",
    "last_listed": 92,
    "last_ok": "2026-12-27"
   },
   "NatWest Group": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://rbs.wd3.myworkdayjobs.com/wday/cxs/rbs/RBS/jobs",
+   "consecutive_failures": 0,
    "last_listed": 55,
    "last_ok": "2026-12-27"
   },
@@ -8599,7 +8601,8 @@
    "last_ok": "2026-12-27"
   },
   "Repsol (incl. Repsol Trading)": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://repsol.wd3.myworkdayjobs.com/wday/cxs/repsol/Repsol/jobs",
    "last_listed": 56,
    "last_ok": "2026-12-27"
   },
@@ -8634,7 +8637,8 @@
    "last_ok": "2026-12-27"
   },
   "Shell": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs",
    "last_listed": 15,
    "last_ok": "2026-12-27"
   },
@@ -8654,7 +8658,8 @@
    "last_ok": "2026-12-27"
   },
   "State Street": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs",
    "last_listed": 90,
    "last_ok": "2026-12-27"
   },
@@ -8664,8 +8669,7 @@
    "last_ok": "2026-12-27"
   },
   "TD Securities": {
-   "consecutive_failures": 1,
-   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://td.wd3.myworkdayjobs.com/wday/cxs/td/TD_Bank_Careers/jobs",
+   "consecutive_failures": 0,
    "last_listed": 41,
    "last_ok": "2026-12-27"
   },
@@ -8694,7 +8698,8 @@
    "last_ok": "2026-12-27"
   },
   "Trafigura": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://trafigura.wd3.myworkdayjobs.com/wday/cxs/trafigura/TrafiguraCareerSite/jobs",
    "last_listed": 19,
    "last_ok": "2026-12-27"
   },
@@ -8734,7 +8739,8 @@
    "last_ok": "2026-12-27"
   },
   "Wellington Management": {
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
+   "last_error": "HTTPError: 429 Client Error: Too Many Requests for url: https://wellington.wd5.myworkdayjobs.com/wday/cxs/wellington/External/jobs",
    "last_listed": 33,
    "last_ok": "2026-12-27"
   },
