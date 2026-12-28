@@ -2,45 +2,6 @@
   "about": "Offers found once a day by the scheduled Claude web search session. Only what web search results show is recorded. Read by the tracker (source 'Web search (daily Claude session)'); the usual filters apply.",
   "leads": [
     {
-      "title": "2027 | EMEA | Dubai | Asset Management, Client Solutions Group | Seasonal/Off-Cycle",
-      "company": "Goldman Sachs",
-      "location": "Dubai",
-      "url": "https://higher.gs.com/roles/183943",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "Goldman Sachs 2027 EMEA Dubai Asset Management, Client Solutions Group, seasonal / off-cycle internship; length varies by university.",
-      "site": "higher.gs.com",
-      "found": "2026-11-27",
-      "query": "Dubai 2027 summer analyst asset management intern Goldman Sachs JP Morgan Dubai asset wealth summer"
-    },
-    {
-      "title": "Structuring Internship - Design and Implementation of Cross-Asset QIS Indices",
-      "company": "Marex Solutions",
-      "location": "London",
-      "url": "https://solutions.marex.com/careers/career-opportunities/46c20d6412e201-structuring-internship-design-and-implementation-of-cross-asset-qis-indices",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "Marex 6-month internship on the Cross-Asset Structuring team (London or Paris): QIS index design, payoff engineering, internal memos and client materials; Python and derivatives pricing. Start year not stated.",
-      "site": "solutions.marex.com",
-      "found": "2026-11-27",
-      "query": "London 2027 internship structured products equity derivatives intern bank summer analyst structuring"
-    },
-    {
-      "title": "Multi Asset Summer Internship Programme 2027 - Hong Kong",
-      "company": "Fidelity International",
-      "location": "Hong Kong",
-      "url": "https://targetjobs.co.uk/jobs/multi-asset-summer-internship-programme-2027-hong-kong-240657",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "Fidelity International Multi Asset summer internship programme 2027, Hong Kong. (Fidelity's Hong Kong equity research internship closed 11 Sept 2026; this one's deadline not shown.)",
-      "site": "targetjobs.co.uk",
-      "found": "2026-11-27",
-      "query": "Hong Kong 2027 off-cycle internship investment research equity analyst Jan-Jun Hong Kong asset manager"
-    },
-    {
       "title": "Graham Capital Summer Internship London 2027",
       "company": "Graham Capital Management",
       "location": "London",
@@ -1261,6 +1222,58 @@
       "site": "job-boards.greenhouse.io",
       "found": "2026-12-27",
       "query": "Singapore Hong Kong quantitative trading intern 2027 off-cycle January OR summer apply open"
+    },
+    {
+      "title": "Stage 6 mois - Investment Specialist (F/H) - janvier 2027",
+      "company": "Ostrum Asset Management (Natixis IM)",
+      "location": "Paris 13e",
+      "url": "https://www.welcometothejungle.com/en/companies/natixis/jobs/stage-6-mois-investment-specialist-f-h_paris-13e-arrondissement",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "Stage 6 mois dès janvier 2027, Investment Specialist (synthèse des enjeux de marché pour les équipes commerciales), Ostrum AM, Paris 13e. Date de publication non visible.",
+      "site": "www.welcometothejungle.com",
+      "found": "2026-12-28",
+      "query": "stage 2027 Paris gestion de portefeuille OR trading Amundi OR AXA IM OR Ostrum offre"
+    },
+    {
+      "title": "Stage - Gestion Solutions Structurées et Blended Finance (H/F)",
+      "company": "Amundi Asset Management",
+      "location": "Paris",
+      "url": "https://www.engagement-jeunes.com/fr/detail-offre/39919956/stage-amundi-asset-management-gestion-solutions-structurees-et-blended-finance-h-f.html",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "Stage en gestion de solutions structurées et blended finance chez Amundi AM, Paris. Date de début et de publication non visibles : à vérifier.",
+      "site": "www.engagement-jeunes.com",
+      "found": "2026-12-28",
+      "query": "stage 2027 Paris gestion de portefeuille OR trading Amundi OR AXA IM OR Ostrum offre"
+    },
+    {
+      "title": "Shell Assessed Internship Programme 2027",
+      "company": "Shell",
+      "location": "London",
+      "url": "https://www.gradcracker.com/hub/71/shell/work-placement-internship/83266/shell-assessed-internship-programme-2027",
+      "published": "",
+      "deadline": "2027-01-31",
+      "open_confirmed": false,
+      "snippet": "Stage évalué 10-12 semaines dès juin 2027 (Londres, filières variées, possiblement trading/commercial). Deadline 31/01/2027 selon l'extrait. Filière trading non confirmée.",
+      "site": "www.gradcracker.com",
+      "found": "2026-12-28",
+      "query": "London 2027 energy trading internship OR graduate apply deadline 2027 utility OR trading house"
+    },
+    {
+      "title": "2027 Treasury Intern UAE",
+      "company": "Standard Chartered",
+      "location": "Dubai",
+      "url": "https://www.bayt.com/ar/uae/jobs/2027-treasury-intern-uae-75430145/",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "Stage Treasury 2027 aux Émirats (Dubaï), début juin 2027, assessment centres dès nov. 2026, étudiants en avant-dernière année. Via Bayt (agrégateur) ; priorité possible aux nationaux UAE : à vérifier.",
+      "site": "www.bayt.com",
+      "found": "2026-12-28",
+      "query": "Dubai 2027 graduate trainee markets bank Mashreq OR FAB OR Emirates NBD treasury apply"
     }
   ]
 }
