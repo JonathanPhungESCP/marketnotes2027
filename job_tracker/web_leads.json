@@ -2,19 +2,6 @@
   "about": "Offers found once a day by the scheduled Claude web search session. Only what web search results show is recorded. Read by the tracker (source 'Web search (daily Claude session)'); the usual filters apply.",
   "leads": [
     {
-      "title": "Assistant Sales H/F (stage, FIC - Global Markets)",
-      "company": "Crédit Agricole CIB",
-      "location": "Paris",
-      "url": "https://www.efinancialcareers.com/jobs-France-Montrouge-Assistant_Sales_HF.id24542170",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "Stage Crédit Agricole CIB, Montrouge (Grand Paris): au sein de la division Global Markets, stage dans la salle des marchés du département FIC, en césure ou fin d'études. Date de début non indiquée.",
-      "site": "efinancialcareers.com",
-      "found": "2026-12-01",
-      "query": "stage 2027 Paris Crédit Agricole CIB Global Markets stage trading sales structuration offre 2027 Montrouge"
-    },
-    {
       "title": "Financial Derivatives Intern (France)",
       "company": "Euronext",
       "location": "Paris",
@@ -1235,6 +1222,19 @@
       "site": "www.brightnetwork.co.uk",
       "found": "2026-12-30",
       "query": "London 2027 summer internship investment research OR asset management deadline January 2027 apply"
+    },
+    {
+      "title": "Intern, Quantitative Analyst",
+      "company": "Natixis CIB",
+      "location": "Hong Kong",
+      "url": "https://jobs.ctgoodjobs.hk/job/09462606/intern-quantitative-analyst",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "Stage quant analyst chez Natixis CIB Hong Kong (via CTgoodjobs). Date de publication et de début non visibles : à vérifier.",
+      "site": "jobs.ctgoodjobs.hk",
+      "found": "2027-01-01",
+      "query": "Hong Kong trainee OR internship 2027 markets Natixis CIB new posting"
     }
   ]
 }
