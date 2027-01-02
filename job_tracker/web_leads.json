@@ -2,58 +2,6 @@
   "about": "Offers found once a day by the scheduled Claude web search session. Only what web search results show is recorded. Read by the tracker (source 'Web search (daily Claude session)'); the usual filters apply.",
   "leads": [
     {
-      "title": "Financial Derivatives Intern (France)",
-      "company": "Euronext",
-      "location": "Paris",
-      "url": "https://www.euronext.com/pt/about/careers/job-offers/r29078-france-financial-derivatives-intern",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "Euronext Financial Derivatives intern, Paris, ideally from January 2027, in the Pricing and Liquidity team.",
-      "site": "www.euronext.com",
-      "found": "2026-12-02",
-      "query": "stage janvier 2027 Paris trading desk banque offre stage marchés publiée décembre 2026"
-    },
-    {
-      "title": "Equity Research Summer Internship Programme 2027 - Singapore",
-      "company": "Fidelity International",
-      "location": "Singapore",
-      "url": "https://targetjobs.co.uk/jobs/equity-research-summer-internship-programme-2027-singapore-240651",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "Fidelity International 10-week equity research summer internship 2027, Singapore. (Fidelity's Hong Kong equivalent closed 11 Sept 2026; Singapore deadline not shown.)",
-      "site": "targetjobs.co.uk",
-      "found": "2026-12-02",
-      "query": "Singapore 2027 internship research analyst equity research broker Jefferies CLSA Macquarie Singapore intern"
-    },
-    {
-      "title": "2027 Off-cycle Internship - Global Research - Singapore",
-      "company": "UBS",
-      "location": "Singapore",
-      "url": "https://sg.jooble.org/jdp/-6549493125894808996",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "UBS 2027 off-cycle internship in Investment Bank Equity Research, Singapore, starting January 2027: research reports, team meetings, client presentations. (Aggregator link.)",
-      "site": "sg.jooble.org",
-      "found": "2026-12-02",
-      "query": "Singapore 2027 internship research analyst equity research broker Jefferies CLSA Macquarie Singapore intern"
-    },
-    {
-      "title": "Central Trading Summer Internship 2027 (London)",
-      "company": "Man Group",
-      "location": "London",
-      "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4988791101",
-      "published": "",
-      "deadline": "",
-      "open_confirmed": false,
-      "snippet": "Man Group Central Trading summer internship, London, 21 June - 10 September 2027; assessment centre in London in November/December.",
-      "site": "job-boards.eu.greenhouse.io",
-      "found": "2026-12-02",
-      "query": "London 2027 summer internship trading firm applications still open December 2026 market maker prop"
-    },
-    {
       "title": "2027 | EMEA | Dubai | FICC & Equities (Sales & Trading) | Seasonal/Off Cycle Internship",
       "company": "Goldman Sachs",
       "location": "Dubai",
@@ -1235,6 +1183,32 @@
       "site": "jobs.ctgoodjobs.hk",
       "found": "2027-01-01",
       "query": "Hong Kong trainee OR internship 2027 markets Natixis CIB new posting"
+    },
+    {
+      "title": "VIE - Quantitative Research Analyst (M/F)",
+      "company": "Crédit Agricole CIB",
+      "location": "Singapore",
+      "url": "https://www.jobteaser.com/da/job-offers/3cd9e591-076a-4a6b-8eba-f9661c6c2c2c-credit-agricole-cib-quantitative-research-analyst-m-f",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "VIE 12 mois en recherche quantitative, Singapour, prise de fonction 01/03/2027, Bac+5/M2 requis. Date de publication non visible.",
+      "site": "www.jobteaser.com",
+      "found": "2027-01-02",
+      "query": "Singapore VIE OR trainee 2027 markets Crédit Agricole OR Natixis OR BNP new offer"
+    },
+    {
+      "title": "Stage - Analyste Sectoriel Industriel Métaux & Mines (H/F)",
+      "company": "BNP Paribas",
+      "location": "Paris (Millénaire)",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-analyste-sectoriel-industriel-metaux-mines-h-f",
+      "published": "",
+      "deadline": "",
+      "open_confirmed": false,
+      "snippet": "Stage 6 mois dès mars 2027, études sectorielles métaux & mines et suivi des cours des matières premières, Paris ; Bac+4/5 spécialisé matières premières. Date de publication non visible.",
+      "site": "group.bnpparibas",
+      "found": "2027-01-02",
+      "query": "stage 2027 Paris trading matières premières OR commodities OR énergie banque OR négoce"
     }
   ]
 }
